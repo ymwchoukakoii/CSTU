@@ -1,0 +1,141 @@
+{
+  "source_project": "../STD-MAE",
+  "main_config_sources": {
+    "cstu/CSMAE_PEMS03.py": [
+      "SMAE_PEMS03.py",
+      "SMAE_PEMS03_DEGREE.py"
+    ],
+    "cstu/CTMAE_PEMS03.py": [
+      "TMAE_PEMS03.py",
+      "TMAE_PEMS03_MV.py"
+    ],
+    "cstu/CSTU_PEMS03.py": [
+      "STDMAE_PEMS03.py",
+      "STDMAE_PEMS03_CDMP_DI.py"
+    ],
+    "cstu/CSMAE_PEMS04.py": [
+      "SMAE_PEMS04.py",
+      "SMAE_PEMS04_DEGREE.py",
+      "SMAE_PEMS04_DEGREE_L2016.py"
+    ],
+    "cstu/CTMAE_PEMS04.py": [
+      "TMAE_PEMS04.py",
+      "TMAE_PEMS04_MV.py",
+      "TMAE_PEMS04_MV_L2016.py"
+    ],
+    "cstu/CSTU_PEMS04.py": [
+      "STDMAE_PEMS04.py",
+      "STDMAE_PEMS04_HPARAM_L2016.py"
+    ],
+    "cstu/CSMAE_PEMS07.py": [
+      "SMAE_PEMS07.py",
+      "SMAE_PEMS07_DEGREE.py"
+    ],
+    "cstu/CTMAE_PEMS07.py": [
+      "TMAE_PEMS07.py",
+      "TMAE_PEMS07_MV.py"
+    ],
+    "cstu/CSTU_PEMS07.py": [
+      "STDMAE_PEMS07.py",
+      "STDMAE_PEMS07_CDMP_DI.py"
+    ],
+    "cstu/CSMAE_PEMS08.py": [
+      "SMAE_PEMS08.py",
+      "SMAE_PEMS08_DEGREE.py"
+    ],
+    "cstu/CTMAE_PEMS08.py": [
+      "TMAE_PEMS08.py",
+      "TMAE_PEMS08_MV.py"
+    ],
+    "cstu/CSTU_PEMS08.py": [
+      "STDMAE_PEMS08.py",
+      "STDMAE_PEMS08_CDMP_DI.py"
+    ]
+  },
+  "unchanged_source_sha256": {
+    "cstu/cstu_arch/graphwavenet/__init__.py": "9069cb9bfb361a543573f55e9fa33ccbfc17a8300b2bca181a0507ed49321440",
+    "cstu/cstu_arch/graphwavenet/model.py": "9f959eaecb33897f19166e168b7a7324052fab5977dc2b4acc7e245fe54efc0f",
+    "cstu/cstu_arch/mask/__init__.py": "89e527a1338ee04390525d32ecdad1437fe02609c232b640cd7a2378183d9ca2",
+    "cstu/cstu_arch/mask/mask.py": "9cc91bb13bf9fec0e123254d17b2ac1f3795cd559e8f34e4590607615f0068ee",
+    "cstu/cstu_arch/mask/maskgenerator.py": "24ab78a602bf1fd44f280631b1e6cd5cb72120659f154498c9d6e5ebc9839c99",
+    "cstu/cstu_arch/mask/patch.py": "2828f184eb444b7d9daac154d356850de5f782475c8a90b1f00135fab5ae683a",
+    "cstu/cstu_arch/mask/positional_encoding.py": "fccc9d9ac3ef79de025fdd5822ac90bb4bc1b263ef64c19057ce2a8898e6e076",
+    "cstu/cstu_arch/mask/transformer_layers.py": "a62c0ca5ddb3732b0c3e87a8cc9471dfcbbbe7fae490e2c55317b63b870f617e",
+    "cstu/cstu_data/__init__.py": "2de577d5675585bc4b4d1c38a986e3b1835a73a7c2ed7f66189829393e42326e",
+    "cstu/cstu_data/forecasting_dataset.py": "f49feebb661cbcc0e7fba8a683f03289a5d418efc32f49ea51d43a15f2481336",
+    "cstu/cstu_data/pretraining_dataset.py": "39fa9e3de49e8bee6ccf04f7de5ed4a6c751518d5013d1578d8d7c8082ea0560",
+    "cstu/cstu_runner/mask_runner.py": "aacad6d3a46cf5a419778901777b0d279fe86b5d8e9ed5a4342900c840360a62",
+    "basicts/data/__init__.py": "6ebc8e62a1376b63d03d738bba1b513189f1c64fb5ed9e9b6da82c3cf44950ef",
+    "basicts/data/dataset.py": "0abc469d4e32ca3c00815d995bc3a321edf0e5abd5d862df7fa78aa5f95b114a",
+    "basicts/data/registry.py": "a552a986623bbe7231a7e1bc54df6a8f3a402d79843c6ab630d068b6499d1720",
+    "basicts/data/transform.py": "6844699f918882f40ce2a532091d94925e95aa2cfb78b990d96c0f4314a90d47",
+    "basicts/losses/__init__.py": "462b1c2acde7b3e6f019e852d63e6434436b420acb30681af1382ed704dbbecb",
+    "basicts/losses/losses.py": "7a0b2d818934f2b7018acfa4af3ac48d6a030829f1d9b6343ccbaef525f1f483",
+    "basicts/metrics/__init__.py": "909a77e0bde9b9419b76d7b529687140ffe0ee18b91ac006109feba758088234",
+    "basicts/metrics/mae.py": "8a3b6efe5456a9338947c3d58eaeaf341ea445a3cfd5a017bdc9933ab0af1ad3",
+    "basicts/metrics/mape.py": "5a360546dffed52a644fe17efec60f15b81e7583e357bce8f32f5249d47dcd26",
+    "basicts/metrics/rmse.py": "87e18118a412171d6a28c1e4389f298fa35abc87120f008e78bf7e015efbd512",
+    "basicts/utils/__init__.py": "9ef9c0ca0b5e9d65ea9326532e7f693146bb1c7842c33d981bc125ba720c5e91",
+    "basicts/utils/adjacent_matrix_norm.py": "c547fb10800000c81ef01611bd464f3ba2e1754ce28b90594775b8771779fb6a",
+    "basicts/utils/misc.py": "2b5f7ba6e91b626a7e4a548e06b0b8e2832770a8a4871c3ba58acbadfa76a4c6",
+    "basicts/utils/serialization.py": "2c4a6ab27b53f71a0280c9821f47ce1d47c160f9146bbfb1c5eb16ed9e93987d",
+    "basicts/__init__.py": "1180cbbeb4e10908daa67bfd0219507b6139b98858e9c0e0e868eb17cd401028",
+    "basicts/launcher.py": "6d0beb61f307d830220ae47b3adfaeea33058ef58bfc5affea6ebe42ca40cd3a",
+    "basicts/runners/base_runner.py": "9d6b73eb86233adc1c89064779e72e7d5fdc716bb52b3c8c68c037c14508d513",
+    "basicts/runners/base_tsf_runner.py": "3b5e10d757954a1bde494ed5927055f3c56dc1949bb9edb537426a0046aaefdd",
+    "cstu/cdmp_prior.py": "fd26296f5b36a647528ef48dd30dcc7e43b6cec758a04150be66a94e63f71cf1",
+    "scripts/data_preparation/PEMS03/generate_training_data.py": "7a72112609010a471b33a90cbd11c0182dfd2053793036b2e60913e4fa47a33f",
+    "scripts/data_preparation/PEMS03/generate_adj_mx.py": "da8c4174146d02a7e4d2f02135592f6b53661f11db2f0f46747572e0755e25ea",
+    "scripts/data_preparation/PEMS04/generate_training_data.py": "e2515932ceec96d79d6e02bebe9dd5f5e8d2756ff8d6fdfb82f370e792594006",
+    "scripts/data_preparation/PEMS04/generate_adj_mx.py": "b10c6bec29ee09c71b87348d384464e2d84d77d9d28c0df952ab8780f10ccd13",
+    "scripts/data_preparation/PEMS07/generate_training_data.py": "36e669a3232b0c292f6a8a818628309f13ed351123896934d4fa0aa09a593a38",
+    "scripts/data_preparation/PEMS07/generate_adj_mx.py": "d98173dbbe1688a0e66320384ea93e6fd7d6c118bbf837797cf67ce69824bec1",
+    "scripts/data_preparation/PEMS08/generate_training_data.py": "1ed3a5233cfa9af6ae29c0ab6a3de19e2792139837ab6f384e1552f3e7876431",
+    "scripts/data_preparation/PEMS08/generate_adj_mx.py": "54c1a9c96be8015688508190bef2e46717a1dfe2001e42a38431e4ad043ae0c8"
+  },
+  "renamed_source_paths": {
+    "cstu/cstu_arch/__init__.py": "stdmae/stdmae_arch/__init__.py",
+    "cstu/cstu_arch/graphwavenet/__init__.py": "stdmae/stdmae_arch/graphwavenet/__init__.py",
+    "cstu/cstu_arch/graphwavenet/model.py": "stdmae/stdmae_arch/graphwavenet/model.py",
+    "cstu/cstu_arch/mask/__init__.py": "stdmae/stdmae_arch/mask/__init__.py",
+    "cstu/cstu_arch/mask/mask.py": "stdmae/stdmae_arch/mask/mask.py",
+    "cstu/cstu_arch/mask/maskgenerator.py": "stdmae/stdmae_arch/mask/maskgenerator.py",
+    "cstu/cstu_arch/mask/patch.py": "stdmae/stdmae_arch/mask/patch.py",
+    "cstu/cstu_arch/mask/positional_encoding.py": "stdmae/stdmae_arch/mask/positional_encoding.py",
+    "cstu/cstu_arch/mask/transformer_layers.py": "stdmae/stdmae_arch/mask/transformer_layers.py",
+    "cstu/cstu_arch/cstu.py": "stdmae/stdmae_arch/stdmae.py",
+    "cstu/cstu_data/__init__.py": "stdmae/stdmae_data/__init__.py",
+    "cstu/cstu_data/forecasting_dataset.py": "stdmae/stdmae_data/forecasting_dataset.py",
+    "cstu/cstu_data/pretraining_dataset.py": "stdmae/stdmae_data/pretraining_dataset.py",
+    "cstu/cstu_runner/__init__.py": "stdmae/stdmae_runner/__init__.py",
+    "cstu/cstu_runner/mask_runner.py": "stdmae/stdmae_runner/mask_runner.py",
+    "cstu/cstu_runner/cstu_runner.py": "stdmae/stdmae_runner/stdmae_runner.py",
+    "cstu/cdmp_prior.py": "stdmae/cdmp_prior.py"
+  },
+  "renamed_source_files": {
+    "cstu/cstu_arch/__init__.py": {
+      "source_path": "stdmae/stdmae_arch/__init__.py",
+      "source_sha256": "7d0da6123b129195fa236f29b932098002ba635660ce8b3a8292cb6273a8e528",
+      "clean_sha256": "2f2e1dfed679840e82f6619a15c3b494e0a45e8d1c1abe0f40f85a7b61439c6e",
+      "change": "Rename package/module/class references to CSTU; preserve computation and state_dict keys."
+    },
+    "cstu/cstu_arch/cstu.py": {
+      "source_path": "stdmae/stdmae_arch/stdmae.py",
+      "source_sha256": "e8ec33738d33c0d5c4e5ee7d0ed7cea343373fe38d8370df6d19293f77c3ce28",
+      "clean_sha256": "c9565b45a41f9e5f3692007bf02badc90293198b331b8eef76435ba6c863f39a",
+      "change": "Rename package/module/class references to CSTU; preserve computation and state_dict keys."
+    },
+    "cstu/cstu_runner/__init__.py": {
+      "source_path": "stdmae/stdmae_runner/__init__.py",
+      "source_sha256": "6ed925596b7c4ce9557da760b25d9e0707ccec860a83ba428645cd4317cfa24c",
+      "clean_sha256": "f0477e94043930d3e282bed6565a1b20a153ee4422f515818f05640d0c4a0bce",
+      "change": "Rename package/module/class references to CSTU; preserve computation and state_dict keys."
+    },
+    "cstu/cstu_runner/cstu_runner.py": {
+      "source_path": "stdmae/stdmae_runner/stdmae_runner.py",
+      "source_sha256": "ee707803247c70469198acb9563fef765304912883388cc8ad9ac765dbb8884c",
+      "clean_sha256": "b34461bac04cf3a86e8064c930ac77ffdebcfbf19bc96d016e0dabca020753e8",
+      "change": "Rename package/module/class references to CSTU; preserve computation and state_dict keys."
+    }
+  }
+}
